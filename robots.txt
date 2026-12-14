@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /old-portfolio-2022/
+Disallow: /CanIHelpU/
+Sitemap: https://mahanthyalla.in/sitemap.xml
